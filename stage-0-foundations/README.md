@@ -27,6 +27,7 @@
 | 0.3 | 网络基础 | [03-network.md](./03-network.md) |
 | 0.4 | 开发环境与编辑器 | [04-editor-env.md](./04-editor-env.md) |
 | 0.5 | 英文阅读与检索 | [05-english-search.md](./05-english-search.md) |
+| 0.6 | 正则表达式 | [06-regex.md](./06-regex.md) |
 
 以下为本阶段总览，细节请进入对应子文档。
 

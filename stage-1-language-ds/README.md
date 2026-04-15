@@ -18,6 +18,7 @@
 | 1.6 | 工程化与测试 | [06-engineering-testing.md](./06-engineering-testing.md) |
 | 1.7 | 数据结构 | [07-data-structures.md](./07-data-structures.md) |
 | 1.8 | 算法与刷题 | [08-algorithms.md](./08-algorithms.md) |
+| 1.9 | 内存模型与性能直觉 | [09-memory-performance.md](./09-memory-performance.md) |
 
 以下为阶段总览，细节请进入子文档。
 

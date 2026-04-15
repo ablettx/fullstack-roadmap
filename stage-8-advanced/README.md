@@ -6,6 +6,22 @@
 
 ---
 
+## 子文档索引
+
+| # | 主题 | 文档 |
+|---|------|------|
+| 8.1 | 系统架构 | [01-architecture.md](./01-architecture.md) |
+| 8.2 | 性能工程 | [02-performance.md](./02-performance.md) |
+| 8.3 | 安全工程 | [03-security.md](./03-security.md) |
+| 8.4 | 云原生 | [04-cloud-native.md](./04-cloud-native.md) |
+| 8.5 | AI 与 LLM 应用开发 | [05-ai-llm.md](./05-ai-llm.md) |
+| 8.6 | 移动端 | [06-mobile.md](./06-mobile.md) |
+| 8.7 | 大前端进阶 | [07-frontend-advanced.md](./07-frontend-advanced.md) |
+| 8.8 | 数据工程 | [08-data-engineering.md](./08-data-engineering.md) |
+| 8.9 | 软技能与职业发展 | [09-soft-skills.md](./09-soft-skills.md) |
+
+---
+
 ## 一、学习定位
 
 阶段 0 ～ 7 让你具备"独立交付全栈产品"的能力，达到初级 → 中级工程师水准。
@@ -215,5 +231,5 @@ LLM 应用 + 大前端 + 数据工程
 
 ---
 
-上一阶段 ← [阶段 7 综合全栈项目](./stage-7-capstone.md)
-回到首页 → [README](./README.md)
+上一阶段 ← [阶段 7 综合全栈项目](../stage-7-capstone/README.md)
+回到首页 → [README](../README.md)
