@@ -6,6 +6,23 @@
 
 ---
 
+## 细分文档
+
+| # | 主题 | 文档 |
+|---|------|------|
+| 3.1 | Vue 3 路线 | [01-vue.md](./01-vue.md) |
+| 3.2 | React 路线 | [02-react.md](./02-react.md) |
+| 3.3 | 组件设计与工程架构 | [03-architecture.md](./03-architecture.md) |
+| 3.4 | 网络层与数据获取 | [04-network-layer.md](./04-network-layer.md) |
+| 3.5 | 前端性能优化 | [05-performance.md](./05-performance.md) |
+| 3.6 | 鉴权、表单与权限 | [06-auth-forms.md](./06-auth-forms.md) |
+| 3.7 | 前端测试 | [07-testing.md](./07-testing.md) |
+| 3.8 | SSR / SSG 与 Meta 框架 | [08-ssr-meta.md](./08-ssr-meta.md) |
+
+以下为阶段总览。
+
+---
+
 ## 一、框架选型
 
 二选一精通（其他了解即可）：

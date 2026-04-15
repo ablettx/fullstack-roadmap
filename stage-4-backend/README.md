@@ -6,6 +6,25 @@
 
 ---
 
+## 子文档索引
+
+| # | 主题 | 文档 |
+|---|------|------|
+| 4.1 | 后端框架选型 | [01-framework-selection.md](./01-framework-selection.md) |
+| 4.2 | 分层架构 | [02-layered-architecture.md](./02-layered-architecture.md) |
+| 4.3 | RESTful API 设计 | [03-rest-api.md](./03-rest-api.md) |
+| 4.4 | 参数校验与 DTO | [04-validation-dto.md](./04-validation-dto.md) |
+| 4.5 | 认证与授权 | [05-auth.md](./05-auth.md) |
+| 4.6 | 中间件与横切关注点 | [06-middleware.md](./06-middleware.md) |
+| 4.7 | ORM 与数据库访问 | [07-orm-database.md](./07-orm-database.md) |
+| 4.8 | 缓存与 Redis | [08-cache-redis.md](./08-cache-redis.md) |
+| 4.9 | 消息队列与异步任务 | [09-message-queue.md](./09-message-queue.md) |
+| 4.10 | 文件上传与对象存储 | [10-file-upload.md](./10-file-upload.md) |
+| 4.11 | 可观测性 | [11-observability.md](./11-observability.md) |
+| 4.12 | 后端测试 | [12-testing.md](./12-testing.md) |
+
+---
+
 ## 一、框架选型
 
 按主力语言选择（与阶段 1 保持一致）：
@@ -228,5 +247,5 @@
 
 ---
 
-上一阶段 ← [阶段 3 前端框架进阶](./stage-3-frontend-framework.md)
-下一阶段 → [阶段 5 数据库与数据建模](./stage-5-database.md)
+上一阶段 ← [阶段 3 前端框架进阶](../stage-3-frontend-framework/README.md)
+下一阶段 → [阶段 5 数据库与数据建模](../stage-5-database/README.md)

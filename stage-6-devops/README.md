@@ -6,6 +6,20 @@
 
 ---
 
+## 子文档索引
+
+| # | 主题 | 文档 |
+|---|------|------|
+| 6.1 | Docker 基础 | [01-docker.md](./01-docker.md) |
+| 6.2 | Docker Compose | [02-docker-compose.md](./02-docker-compose.md) |
+| 6.3 | Kubernetes 入门 | [03-kubernetes.md](./03-kubernetes.md) |
+| 6.4 | CI/CD | [04-cicd.md](./04-cicd.md) |
+| 6.5 | 部署与发布 | [05-deployment.md](./05-deployment.md) |
+| 6.6 | 监控与告警 | [06-monitoring.md](./06-monitoring.md) |
+| 6.7 | 配置与密钥管理 | [07-config-secrets.md](./07-config-secrets.md) |
+
+---
+
 ## 一、学习目标
 
 - 容器化任意项目并编排多服务
@@ -201,5 +215,5 @@
 
 ---
 
-上一阶段 ← [阶段 5 数据库](./stage-5-database.md)
-下一阶段 → [阶段 7 综合全栈项目](./stage-7-capstone.md)
+上一阶段 ← [阶段 5 数据库](../stage-5-database/README.md)
+下一阶段 → [阶段 7 综合全栈项目](../stage-7-capstone/README.md)

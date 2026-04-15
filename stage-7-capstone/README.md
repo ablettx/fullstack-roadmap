@@ -6,6 +6,17 @@
 
 ---
 
+## 子文档索引
+
+| # | 主题 | 文档 |
+|---|------|------|
+| 7.1 | 项目选型 | [01-project-selection.md](./01-project-selection.md) |
+| 7.2 | 周计划执行 | [02-weekly-plan.md](./02-weekly-plan.md) |
+| 7.3 | 工程规范 | [03-engineering-standards.md](./03-engineering-standards.md) |
+| 7.4 | 项目展示与面试 | [04-showcase.md](./04-showcase.md) |
+
+---
+
 ## 一、学习目标
 
 本阶段不引入新知识点，而是把前面所学综合运用，验证真实工程能力：
@@ -182,5 +193,5 @@
 
 ---
 
-上一阶段 ← [阶段 6 工程化与 DevOps](./stage-6-devops.md)
-下一阶段 → [阶段 8 进阶与专项](./stage-8-advanced.md)
+上一阶段 ← [阶段 6 工程化与 DevOps](../stage-6-devops/README.md)
+下一阶段 → [阶段 8 进阶与专项](../stage-8-advanced/README.md)

@@ -6,6 +6,20 @@
 
 ---
 
+## 子文档索引
+
+| # | 主题 | 文档 |
+|---|------|------|
+| 5.1 | SQL 基础 | [01-sql-basics.md](./01-sql-basics.md) |
+| 5.2 | 索引 | [02-indexes.md](./02-indexes.md) |
+| 5.3 | 事务与隔离级别 | [03-transactions.md](./03-transactions.md) |
+| 5.4 | 数据建模 | [04-modeling.md](./04-modeling.md) |
+| 5.5 | 查询优化与 EXPLAIN | [05-query-optimization.md](./05-query-optimization.md) |
+| 5.6 | 数据库迁移 | [06-migrations.md](./06-migrations.md) |
+| 5.7 | NoSQL 与专用数据库 | [07-nosql.md](./07-nosql.md) |
+
+---
+
 ## 一、学习目标
 
 - 精通 SQL（含窗口函数、CTE、复杂 JOIN）
@@ -196,5 +210,5 @@
 
 ---
 
-上一阶段 ← [阶段 4 后端开发](./stage-4-backend.md)
-下一阶段 → [阶段 6 工程化与 DevOps](./stage-6-devops.md)
+上一阶段 ← [阶段 4 后端开发](../stage-4-backend/README.md)
+下一阶段 → [阶段 6 工程化与 DevOps](../stage-6-devops/README.md)
